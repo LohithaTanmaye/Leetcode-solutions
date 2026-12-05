@@ -1,0 +1,16 @@
+## Problem: Reverse String (Easy)
+
+**Link:** https://leetcode.com/problems/reverse-string/
+
+### Approach
+
+I used the two-pointer technique, swapping characters from the beginning and end of the array until the pointers met in the middle. This reverses the string in place without using extra memory.
+
+### Complexity
+
+- Time: O(n)
+- Space: O(1)
+
+### Notes
+
+The in-place approach is more memory efficient than creating a separate reversed string.
